@@ -3,8 +3,8 @@
 *Simulation code for the effect of knowledge dissemination on the Gini ratio.*
 
 Code for the paper **"Effect of Time Rate of Knowledge Spread on Gini Ratio"**
-(Dinesh Ganotra, *Journal of the Knowledge Economy*, under review;
-Ms. No. JKEC-D-22-01127).
+(Dinesh Ganotra, *Journal of the Knowledge Economy* **18**, 76 (2027),
+[doi:10.1007/s13132-026-03526-1](https://doi.org/10.1007/s13132-026-03526-1)).
 
 A population model in which a person's resource growth is determined by their
 knowledge, not by their existing wealth. A population constrained to
@@ -75,6 +75,26 @@ gated to ages 10–90), and categorization uses the mean knowledge recorded
 *before* the year's knowledge growth. Mortality is age-based only. See the
 model's docstring in `knowledgegini/game_of_knowledge.py` for the full frozen
 specification.
+
+## Citation
+
+If you use this code, please cite the paper:
+
+> Ganotra, D. Effect of Time Rate of Knowledge Spread on Gini Ratio.
+> *Journal of the Knowledge Economy* **18**, 76 (2027).
+> https://doi.org/10.1007/s13132-026-03526-1
+
+```bibtex
+@article{Ganotra2027KnowledgeGini,
+  author  = {Ganotra, Dinesh},
+  title   = {Effect of Time Rate of Knowledge Spread on Gini Ratio},
+  journal = {Journal of the Knowledge Economy},
+  volume  = {18},
+  pages   = {76},
+  year    = {2027},
+  doi     = {10.1007/s13132-026-03526-1}
+}
+```
 
 ## License
 

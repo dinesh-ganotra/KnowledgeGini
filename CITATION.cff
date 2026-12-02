@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Gini with Knowledge"
+abstract: "Simulation code for the effect of knowledge dissemination on the Gini ratio."
+type: software
+authors:
+  - family-names: Ganotra
+    given-names: Dinesh
+    affiliation: "Indira Gandhi Delhi Technical University for Women, Delhi, India"
+repository-code: "https://github.com/dinesh-ganotra/KnowledgeGini"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Effect of Time Rate of Knowledge Spread on Gini Ratio"
+  authors:
+    - family-names: Ganotra
+      given-names: Dinesh
+  journal: "Journal of the Knowledge Economy"
+  volume: 18
+  start: 76
+  year: 2027
+  doi: "10.1007/s13132-026-03526-1"
